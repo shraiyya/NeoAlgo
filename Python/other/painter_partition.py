@@ -16,8 +16,7 @@ def partition(array, N, K):
                    max(partition(array, i, K - 1),
                        sum(array, i, N - 1)))
     return best
-N, K, T = map(int, input("Enter array size, number
-                         of painters and time: ").split())
+N, K, T = map(int, input("Enter array size, number of painters and time: ").split())
 x = list(map(int, input("Enter board sizes:").split()))
 res = partition(x, N, K)
 print("Minimum time required to paint all the boards: " + str(res * T))

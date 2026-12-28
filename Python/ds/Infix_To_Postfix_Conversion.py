@@ -22,8 +22,7 @@ def infix_to_postfix(infix_expression):
         else:
             '''if priority of char in infix_expression is less than or equal to
                 char at stack[-1] pop out and put in postfix_expression'''
-            while stack and stack[-1] !=
-            '(' and priorities[char] <= priorities[stack[-1]]:
+            while stack and stack[-1] != '(' and priorities[char] <= priorities[stack[-1]]:
                 postfix_expression += stack.pop()
             stack.append(char)
     while stack:

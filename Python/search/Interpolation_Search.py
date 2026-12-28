@@ -10,9 +10,8 @@ def interpolationSearch(arr, size, search_element):
     high = size - 1
     # As array is going to be sorted
     # an element present in array must be in range defined by corner
-    while low <= high and search_element >=
-    arr[low] and search_element <= arr[high]:
-        if low == high:
+    while low <= high and arr[low] <= search_element <= arr[high]:
+        if arr[low] == arr[high]:
             if arr[low] == search_element:
                 return low
             return -1
@@ -71,7 +70,8 @@ def main():
     else:
         # Returning -1 as element has not found
         print ('Element not found')
-main()
+if __name__ == "__main__":
+    main()
 
 """"
 SAMPLE INPUT:

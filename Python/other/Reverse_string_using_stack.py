@@ -13,7 +13,7 @@ class stack:
 #function to reverse a function
 def reverse(string):
 
-   """ 
+    """ 
     >>Input:ziuQ
     >>Output:Quiz
     
