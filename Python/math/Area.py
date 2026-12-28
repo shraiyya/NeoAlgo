@@ -114,7 +114,7 @@ def main():
             b, h = input().split()
             h = int(h)
             b = int(b)
-            print("Parallelogram of height "+str(h)+",base "+str(b)":", end="")
+            print("Parallelogram of height "+str(h)+",base "+str(b)+":", end="")
             print(str(area_parallelogram(h, b)))
             print("you wnat to continue (1/0)", end=" ")
             again_choice = int(input())
